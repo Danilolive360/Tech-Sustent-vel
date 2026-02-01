@@ -74,6 +74,7 @@ html {
 }
 
 .menu {
+    margin: 50px;
     display: flex;
     gap: 20px;
 }
